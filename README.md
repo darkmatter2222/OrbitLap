@@ -2,11 +2,15 @@
 
 A desk-mounted orbital polisher for 2-inch Micro-Mesh pads. One NEMA 17 stepper moves the pad in a **6 mm circle** while a printed PLA flexure guides the bed and resists rotation.
 
-**V3 prototype** · 184 × 184 mm footprint · 9 printed pieces · 1 sealed bearing
+**V3 prototype** · 184 × 184 mm footprint · 9 printed pieces · [printed rotor](hardware/PlainRotor/) or 1 sealed bearing
 
 [Download the project ZIP](https://github.com/darkmatter2222/OrbitLap/archive/refs/heads/main.zip) · [Assembly guide and hardware list](docs/START_HERE.md) · [Fit gauges](hardware/Fit/) · [Print files](hardware/Print/)
 
 ![Assembled OrbitLap and exploded view of the clamped pad and bolted bed](docs/Table.png)
+
+## Build without a purchased bearing
+
+With the standard V3 flexure, print [one 31.90 mm rotor](hardware/PlainRotor/Rotor_B_31p9.stl) in place of part 05 and the 6804 bearing. It uses the same D shaft, nut and set screw. See the [rotor fit table and installation guide](hardware/PlainRotor/) for alternate sizes and the PLA wear tradeoff. All other printed parts stay the same.
 
 ## Start with the fit gauges
 
