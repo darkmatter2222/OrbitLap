@@ -8,6 +8,10 @@ A desk-mounted orbital polisher for 2-inch Micro-Mesh pads. One NEMA 17 stepper 
 
 ![Assembled OrbitLap and exploded view of the clamped pad and bolted bed](docs/Table.png)
 
+## Automatic motor control
+
+[Flash the NodeMCU ESP8266](docs/FIRMWARE.md) using the [prebuilt binary](firmware/OrbitLap-NodeMCU-30rpm.bin) or open this folder in PlatformIO. The separator wiring is reused. **Power-up or reset starts motion automatically.** Hold D2 to ground during boot to stay stopped. Otherwise the controller waits 1.5 seconds after setup and ramps to 30 RPM in two seconds. Tap D2 to stop or restart. The former pump output stays low.
+
 ## Build without a purchased bearing
 
 With the standard V3 flexure, print [one 31.90 mm rotor](hardware/PlainRotor/Rotor_B_31p9.stl) in place of part 05 and the 6804 bearing. It uses the same D shaft, nut and set screw. See the [rotor fit table and installation guide](hardware/PlainRotor/) for alternate sizes and the PLA wear tradeoff. All other printed parts stay the same.
